@@ -66,7 +66,7 @@ Este projeto serviu como ponto de partida para diversas atividades práticas, de
 
 ## 👨‍🏫 Sobre o Instrutor
 
-Este projeto foi desenvolvido como material didático no curso de Front-End, **ministrado por [Wesnei](https://github.com/Wesnei)**.  
+Este projeto foi desenvolvido como material didático no curso de Front-End, ministrado por [Wesnei](https://github.com/Wesnei).  
 Durante o curso, os alunos aplicaram conceitos de estruturação de código, responsividade, animações com bibliotecas externas e organização de arquivos em um projeto prático e funcional.
 
 ---
@@ -75,6 +75,5 @@ Durante o curso, os alunos aplicaram conceitos de estruturação de código, res
 
 Este projeto está licenciado sob os termos da [Licença MIT](https://opensource.org/licenses/MIT).  
 Sinta-se livre para utilizar, modificar e distribuir conforme necessário.
-```
 
 
